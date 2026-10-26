@@ -2,7 +2,7 @@
 
 <p align="left"> 
  Olá!👋 <br> 
-Me chamo Nicholas, sou estudante de Análise e Desenvolvimento de Sistemas, atualmente focado em me tornar <strong>Análista de QA</strong>.<br> Tenho estudado técnicas de testes manuais, automação e metodologias ágeis para garantir entregas de software com qualidade e eficiência
+Me chamo Nicholas, sou estudante de Análise e Desenvolvimento de Sistemas.<br> Tenho estudado técnicas de testes manuais, automação e metodologias ágeis para garantir entregas de software com qualidade e eficiência
 </p>
 
 
@@ -10,9 +10,6 @@ Me chamo Nicholas, sou estudante de Análise e Desenvolvimento de Sistemas, atua
   💼 Ferramentas: Jira, Postman, Selenium, Python, SQL.
 </p>
 
-<p align="left">
-  💌 Por aqui você pode entrar em contato comigo: ⤵️
-</p>
 
 <p align="left">
   <a href="mailto:nicholaslazzarin@gmail.com" title="Gmail">
