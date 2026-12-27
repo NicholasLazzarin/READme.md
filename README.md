@@ -28,4 +28,4 @@ Currently a Technical Writer at **WriteChoice** (remote), where I create API/SDK
 ## Contact
 
 - LinkedIn: [linkedin.com/in/nicholaslazzarin](https://www.linkedin.com/in/nicholaslazzarin)
-- Email: nicholaslazzarin@gmail.com
+- Email: nicholaslazzarin90@gmail.com
